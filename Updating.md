@@ -7,8 +7,8 @@ Updates are manual. Changing GitHub code does not update your server.
 3. Preserve the same `.env`, project name and named data volume. Pull the new digest-pinned image, then recreate the service with Compose.
 4. Open **Preferences → About**, check the installed version, then verify stations, Notebook and QSO mode.
 
-Never use `down -v`, delete `qsobook_data` or prune volumes to update. Beta 5 upgrades the notebook to schema 7. Beta 4 cannot open that schema; rolling back requires a separately preserved pre-upgrade backup, not merely selecting an older image.
+Never use `down -v`, delete `qsobook_data` or prune volumes to update. Beta 5 and stable v0.1.0 both use schema 7; updating between them requires no database migration. Beta 4 cannot open that schema; rolling back requires a separately preserved pre-upgrade backup, not merely selecting an older image.
 
-The optional mutable `:beta` tag follows published betas; pinned version/digest downloads make an intentional update reproducible. There is no automatic update agent or mandatory cloud service.
+The `:stable` and `:latest` channels follow stable releases; `:beta` remains a separate prerelease channel. Pinned version/digest downloads make an intentional update reproducible. There is no automatic update agent or mandatory cloud service.
 
-See the [exact update and backup commands](https://github.com/erickfaria/QSObook/blob/main/docs/BETA.md).
+See the [exact update and backup commands](https://github.com/erickfaria/QSObook/blob/main/docs/INSTALL.md).

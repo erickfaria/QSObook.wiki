@@ -2,7 +2,7 @@
 
 Ready-made Linux ARM64/AMD64 images are published in GitHub Container Registry. A Docker Hub account and local compilation are not needed. Install Docker Engine and the Docker Compose plugin first; if they already run your other containers, use the existing installation.
 
-Follow the [beta installation guide](https://github.com/erickfaria/QSObook/blob/main/docs/BETA.md) for checksum-verified, digest-pinned Compose downloads and a persistent local volume.
+Follow the [stable installation guide](https://github.com/erickfaria/QSObook/blob/main/docs/INSTALL.md) for checksum-verified, digest-pinned Compose downloads and a persistent local volume.
 
 Choose the appropriate access profile:
 

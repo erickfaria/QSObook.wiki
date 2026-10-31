@@ -2,7 +2,7 @@
 
 Open **Preferences → Data** for a consistent SQLite backup download. Keep a private offline copy outside the Raspberry Pi. A backup contains personal notebook data and is not encrypted.
 
-Restoration validates an isolated upload and shows a preview before replacing the entire notebook. It first preserves a validated pre-restore recovery snapshot, then replaces data transactionally and expires old forms. The published v0.1.0 image accepts exact schemas 5–7; current source accepts 5–8, up to 64 MiB. Older snapshots migrate in isolation. v0.1.0 cannot open schema 8. Configuration/password files must be preserved separately.
+Restoration validates an isolated upload and shows a preview before replacing the entire notebook. It first preserves a validated pre-restore recovery snapshot, then replaces data transactionally and expires old forms. v0.2.0 accepts exact schemas 5–8, up to 64 MiB; previous v0.1.0 accepts 5–7. Older snapshots migrate in isolation. v0.1.0 cannot open schema 8. Configuration/password files must be preserved separately.
 
 Delete stations or QSOs from their edit page after confirmation. **Preferences → Trash** restores them independently. There is no permanent purge. Deleting a station does not erase its historical contacts; its callsign stays reserved until restored. A participant link to a trashed QSO becomes available again after restoration.
 

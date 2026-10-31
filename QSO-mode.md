@@ -11,12 +11,12 @@
 
 Adding the same participant again preserves their existing mode, notes and presence. Use **More → Edit** to revise the listening draft. To intentionally record another conversation with that station during the same session, remove and add it again; the earlier QSO stays in history. Repeated confirmations produce one QSO per participation.
 
-New entries preserve manual operator values and fill missing fields. In source builds with RadioID enabled, explicitly typed corrections take priority over still-automatic values, even when saved before the lookup response arrives. Use the registration editor to replace saved values or permanent notes. Historical QSO snapshots stay unchanged when registrations change. Before RadioID changes a registration, existing closed/removed participations retain their previous displayed details. Historical QSOs always keep their own snapshot.
+New entries preserve manual operator values and fill missing fields. With RadioID enabled, explicitly typed corrections take priority over still-automatic values, even when saved before the lookup response arrives. Use the registration editor to replace saved values or permanent notes. Historical QSO snapshots stay unchanged when registrations change. Before RadioID changes a registration, existing closed/removed participations retain their previous displayed details. Historical QSOs always keep their own snapshot.
 
 ![Mobile QSO workspace](https://raw.githubusercontent.com/erickfaria/QSObook/main/docs/screenshots/qso-workspace-mobile.png)
 
-## Optional RadioID in current source
+## Optional RadioID in v0.2.0
 
-This is a schema-8 source feature; the published v0.1.0 image does not include it. Enable **RadioID autofill** under Preferences, then press Enter in the QSO callsign field. SQLite is consulted first; external results fill only untouched empty inputs. Typing alone never contacts RadioID. The form stays editable and messages report progress, missing results or an unavailable provider. Save/confirmation remain usable offline.
+Available since v0.2.0 (schema 8); earlier v0.1.0 does not include it. Enable **RadioID autofill** under Preferences, then press Enter in the QSO callsign field. SQLite is consulted first; external results fill only untouched empty inputs. Typing alone never contacts RadioID. The form stays editable and messages report progress, missing results or an unavailable provider. Save/confirmation remain usable offline.
 
 Consent permits the backend to send necessary callsigns and normal client/IP metadata, never QSOs or notes. Pending registered incomplete stations can be retried in a bounded daily batch. Disable the option for local-only lookup. See the [full behavior and privacy rules](https://github.com/erickfaria/QSObook#optional-radioid-autofill).

@@ -14,4 +14,4 @@ Use an unused port. The Tortuga example uses `18088`, not the occupied `8088`. K
 
 Open the configured URL in a phone/computer browser, choose a language/theme under Preferences and enter QSO mode. Test with fictitious stations first. Maps are optional and initially disabled. Enabling maps/geocoding discloses geographic requests; callsigns, names and notes are never sent to geographic providers.
 
-The published v0.1.0 image uses schema 7 and does not contain RadioID. For current source (schema 8), follow the [source Docker guide](https://github.com/erickfaria/QSObook/blob/main/docs/DOCKER.md). That upgrade needs a pre-upgrade backup for rollback. RadioID is independently off by default; enabling it permits exact backend callsign lookups and bounded daily retries.
+Stable v0.2.0 includes RadioID and uses schema 8. v0.1.0 cannot open the upgraded notebook; preserve a pre-upgrade backup for rollback. To build locally instead, follow the [source Docker guide](https://github.com/erickfaria/QSObook/blob/main/docs/DOCKER.md). RadioID is independently off by default; enabling it permits exact backend callsign lookups and bounded daily retries.

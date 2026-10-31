@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Getting started](Getting-started)
 - [QSO mode](QSO-mode)
+- [RadioID autofill (source)](https://github.com/erickfaria/QSObook#optional-radioid-autofill)
 - [Data and recovery](Data-and-recovery)
 - [Updating](Updating)
 - [Releases](https://github.com/erickfaria/QSObook/releases)

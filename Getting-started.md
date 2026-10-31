@@ -13,3 +13,5 @@ Choose the appropriate access profile:
 Use an unused port. The Tortuga example uses `18088`, not the occupied `8088`. Keep the project name, `.env` and `qsobook_data` volume stable during updates. Only run one QSObook instance against a notebook. Do not expose the password-free profile to the public internet.
 
 Open the configured URL in a phone/computer browser, choose a language/theme under Preferences and enter QSO mode. Test with fictitious stations first. Maps are optional and initially disabled. Enabling maps/geocoding discloses geographic requests; callsigns, names and notes are never sent to geographic providers.
+
+The published v0.1.0 image uses schema 7 and does not contain RadioID. For current source (schema 8), follow the [source Docker guide](https://github.com/erickfaria/QSObook/blob/main/docs/DOCKER.md). That upgrade needs a pre-upgrade backup for rollback. RadioID is independently off by default; enabling it permits exact backend callsign lookups and bounded daily retries.

@@ -12,3 +12,5 @@ Never use `down -v`, delete `qsobook_data` or prune volumes to update. Beta 5 an
 The `:stable` and `:latest` channels follow stable releases; `:beta` remains a separate prerelease channel. Pinned version/digest downloads make an intentional update reproducible. There is no automatic update agent or mandatory cloud service.
 
 See the [exact update and backup commands](https://github.com/erickfaria/QSObook/blob/main/docs/INSTALL.md).
+
+Current source adds schema 8 and optional RadioID, off after migration. The published v0.1.0 image remains schema 7. Building source and opening an older notebook upgrades it; returning to v0.1.0 requires the separately preserved schema-7 backup. Read the [source-build guide](https://github.com/erickfaria/QSObook/blob/main/docs/DOCKER.md) and [compatibility table](https://github.com/erickfaria/QSObook/blob/main/docs/DATA.md) before switching distributions. Merging RadioID to main does not publish a new GHCR image.
